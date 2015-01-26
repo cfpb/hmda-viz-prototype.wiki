@@ -1,4 +1,0 @@
-| Category | Theme  | Epic | GitHub Issue # | Role | I want | so that | Given | When | Then | Date Tested | Testing Comments
-| ------------- | ----------- | ----------- | -----------| ----------- | ----------- | ----------- | ----------- | ----------- | -----------| ----------- | ----------- |
-| FFIEC Landing Page      | Way to access tables| There needs to be a way for the user to access the tables | N/A | As a user | I want to be able to get to the online reports | so that I can run the National Aggregate, Aggregate, and Disclosure tables |
-| FFIEC Landing Page     | Way to access tables     |

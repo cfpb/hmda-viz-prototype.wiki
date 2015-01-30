@@ -24,8 +24,23 @@ _There needs to be a way for the user to access the tables_
 Site View
 
 _There needs to be a way for the user to switch between tables_
-* As a user, I want to be redirected to the other two tables so that I can view a different table than the one I am currently viewing.
- - [ ] Given 
+* As a user, I want to be redirected to the other tables so that I can view a different table than the one I am currently viewing.
+ - [ ] Given that I am viewing Aggregate Tables, when I click on the Disclosure Table link, then I am taken to the Disclosure Tables landing page. _(date tested)_
+
+* As a user, I want to be redirected to the other tables so that I can view a different table than the one I am currently viewing.
+ - [ ] Given that I am viewing Aggregate Tables, when I click on the National Aggregate Table link, then I am taken to the National Aggregate Tables landing page. _(date tested)_
+
+* As a user, I want to be redirected to the other tables so that I can view a different table than the one I am currently viewing.
+ - [ ] Given that I am viewing National Aggregate Tables, when I click on the Aggregate Table link, then I am taken to the Aggregate Tables landing page. _(date tested)_
+
+* As a user, I want to be redirected to the other tables so that I can view a different table than the one I am currently viewing.
+ - [ ] Given that I am viewing National Aggregate Tables, when I click on the Disclosure Table link, then I am taken to the Disclosure Tables landing page. _(date tested)_
+
+* As a user, I want to be redirected to the other tables so that I can view a different table than the one I am currently viewing.
+ - [ ] Given that I am viewing Disclosure Tables, when I click on the Aggregate Table link, then I am taken to the Aggregate Tables landing page. _(date tested)_
+
+* As a user, I want to be redirected to the other tables so that I can view a different table than the one I am currently viewing.
+ - [ ] Given that I am viewing Disclosure Tables, when I click on the National Aggregate Table link, then I am taken to the National Aggregate Tables landing page. _(date tested)_
 
 ***
 

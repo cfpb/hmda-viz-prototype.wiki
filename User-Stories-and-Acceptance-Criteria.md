@@ -102,3 +102,36 @@ _There needs to be a way for the user to filter the tables_
 
 * As a user, I want to be able to select a specific table so that I can pull up that table for a specific MSA/MDs filtered by year and state in excel format.
  - [ ] Given that I have selected a table, when I click on the "excel" file format and the "Select Report" button, then I can see my selected report in excel format.
+
+***
+**Disclosure Table**
+
+Filter
+
+_There needs to be a way for the user to filter the tables_
+* As a user, I want to be able to select a specific year from a drop down list so that I can pull up tables for that specific year.
+ - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see a drop down list for "Year".  
+
+* As a user, I want to be able to input an institution name so that I can pull up tables for that specific institution.
+ - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see a text field for "Institution Name".  
+
+* As a user, I want to be able to select from a list of all states, individual states, District of Columbia, or Puerto Rico so that I can pull up MSA/MDs for the selected location.
+ - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the National Aggregate Tables landing page, then I see a list of all states, individual states, District of Columbia, and Puerto Rico.  
+
+* As a user, I want to be able to choose from a list of MSA/MDs where institutions have tables based on my previously filtered "Year" and "State" so that I can pull up individual tables for a specific MSA/MDs filtered by year and state.
+ - [ ] Given that I have selected a "year" and "state", when I click on the "Retrieve MSA/MDs by State" button, then I can see a list of MSA/MDs where institutions have tables.
+
+* As a user, I want to be able to select all tables for the selected MSA/MD so that I can pull up all available tables for that Year/State/MSAMD in pdf format
+ - [ ] Given that I have selected an MSA/MD from the provided list, when I click on the "Select All Tables for MSA/MD" button, then I can see all the available tables in one pdf file.
+
+* As a user, I want to be able to select all tables for the selected MSA/MD so that I can pull up all available tables for that Year/State/MSAMD in txt format.
+ - [ ] Given that I have selected an MSA/MD from the provided list, when I click on the "Select All Tables for MSA/MD - Text File" button, then I can see all the available tables in one txt file.
+
+* As a user, I want to be able to choose from a list of tables available for the previously selected MSA/MD so that I can see all the available tables for a specific MSA/MDs filtered by year and state.
+ - [ ] Given that I have selected an MSA/MD, when I click on the "Select MSA/MD" button, then I can see all the available tables.
+
+* As a user, I want to be able to select a specific table so that I can pull up that table for a specific MSA/MDs filtered by year and state in pdf format.
+ - [ ] Given that I have selected a table, when I click on the "pdf" file format and the "Select Report" button, then I can see my selected report in pdf format.
+
+* As a user, I want to be able to select a specific table so that I can pull up that table for a specific MSA/MDs filtered by year and state in excel format.
+ - [ ] Given that I have selected a table, when I click on the "excel" file format and the "Select Report" button, then I can see my selected report in excel format.

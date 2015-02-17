@@ -73,6 +73,7 @@ _There needs to be a way for the user to filter the tables_
 * As a user, I want to be able to select a specific table so that I can pull up that table for a specific MSA/MDs filtered by year and state in excel format.
  - [ ] Given that I have selected a table, when I click on the "excel" file format and the "Select Report" button, then I can see my selected report in excel format.
 
+***
 **National Aggregate Table**
 
 Filter

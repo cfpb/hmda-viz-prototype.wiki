@@ -128,10 +128,10 @@ _There needs to be a way for the user to filter the tables_
  - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see an option to sort the search results by "Agency/Respondent ID".  
 
 * As a user, I want to be able to choose how the search results are displayed from a drop down list so that I can sort the search results.
- - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see an option to sort the search results in "Ascending" level.  
+ - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see an option to sort the search results in "Ascending" order.  
 
 * As a user, I want to be able to choose how the search results are displayed from a drop down list so that I can sort the search results.
- - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see an option to sort the search results in "Descending" level.  
+ - [ ] Given that I have accessed the Aggregate and Disclosure Tables landing page, when I open the Disclosure Tables landing page, then I see an option to sort the search results in "Descending" order.  
 
 * As a user, I want to be able to choose a specific institution from a list of search results so that I can see the list of MSA/MDs in which the institution has reports.
  - [ ] Given that I have accessed the Institution List for Selected Search Criteria page, when I select the appropriate institution and click on "Select Institution", then I see all the MSA/MDs in which the institution has a report.
